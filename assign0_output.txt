@@ -1,0 +1,4 @@
+My name is John Rex
+I am running this script from /home/nlq515/courses/cs3423
+My username is nlq515
+I am logged in to fox01.cs.utsa.edu
